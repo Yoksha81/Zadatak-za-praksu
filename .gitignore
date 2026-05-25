@@ -1,0 +1,50 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+conda-meta/
+
+# Environment variables
+.env
+.env.local
+
+# PyCharm / JetBrains
+.idea/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python packaging/build
+build/
+dist/
+*.egg-info/
+
+# Test/cache folders
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs
+*.log
+
+# Project generated files
+doc_embeddings.npy
+top_50_results.csv
+
+# Large/local datasets
+imdb_baze/
+*.tsv.gz
+*.csv.gz
+
+# Optional: if you generate temporary CSV outputs
+*_results.csv
